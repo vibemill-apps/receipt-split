@@ -147,7 +147,7 @@ export default function Home() {
   };
 
   return (
-    <main className="min-h-screen bg-gray-50 py-8 px-4 font-sans">
+    <main className="min-h-screen bg-gray-51 py-8 px-4 font-sans">
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <div className="mb-8">
